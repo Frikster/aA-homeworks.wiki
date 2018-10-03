@@ -28,11 +28,14 @@
 | column name  | data type  | details  | 
 |---|---|---|
 | id  |  integer | not null, primary key  |   
-| author_id  |  integer | not null, indexed, foreign key  |   
+| author_id  |  integer | not null, indexed, foreign key  |  
+| direct_message_channel  |  boolean | includes {true, false}  |  
 | created_at  |datetime   | not null  |  
 | updated_at  |  datetime |  not null | 
 |   |   |   |  
 - author_id references users
+- direct_message_channel
+- direct message channels and regular channels are treated the same for the most part and are thus in the same table
 
 ## UserChannel
 | column name  | data type  | details  | 
