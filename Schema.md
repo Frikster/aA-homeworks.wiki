@@ -23,9 +23,6 @@
 | updated_at  |  datetime |  not null | 
 |   |   |   |  
 - author_id references users
-- index on author_id
-- channel_id references channels
-- index on channel_id
 
 ## Channels 
 | column name  | data type  | details  | 
@@ -36,4 +33,12 @@
 | updated_at  |  datetime |  not null | 
 |   |   |   |  
 - author_id references users
-- index on author_id
+
+## UserChannel
+| column name  | data type  | details  | 
+|---|---|---|
+| id  |  integer | not null, primary key  |   
+| user_id  |  integer | not null, indexed, foreign key  |
+| channel_id  |  integer | not null, indexed, foreign key  |
+|   |   |   |  
+- join table: channel has many user and user has many channels
