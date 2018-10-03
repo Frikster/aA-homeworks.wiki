@@ -1,7 +1,8 @@
 ## Users
 | column name  | data type  | details  | 
 |---|---|---|
-| id  |  integer | not null, primary key  |   
+| id  |  integer | not null, primary key  |  
+| user_channel_id  |  integer | not null, indexed, foreign ke  |  
 | username  |  string | not null, indexed  |   
 | email  | string  | not null, indexed, unique  | 
 | password_digest  | string  | not null  |   
@@ -28,6 +29,7 @@
 | column name  | data type  | details  | 
 |---|---|---|
 | id  |  integer | not null, primary key  |   
+| user_channel_id  |  integer | not null, indexed, foreign ke  |  
 | author_id  |  integer | not null, indexed, foreign key  |  
 | direct_message_channel  |  boolean | includes {true, false}  |  
 | created_at  |datetime   | not null  |  
